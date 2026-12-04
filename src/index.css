@@ -1,0 +1,11 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{@apply bg-ink text-ivory font-sans font-light antialiased overflow-x-hidden}
+h1,h2,h3,h4{@apply font-serif font-normal}
+.glow-h{text-shadow:0 0 28px rgba(201,162,77,.35)}
+.gold-card{@apply border border-gold/50 rounded-2xl transition duration-500 hover:border-gold hover:shadow-[0_0_30px_rgba(201,162,77,.18)]}
+.btn{@apply inline-block rounded-full border border-gold px-7 py-3 text-sm tracking-widest uppercase text-gold transition hover:bg-gold hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold}
+.btn-fill{@apply bg-gold text-ink hover:bg-ivory hover:border-ivory}
+.field{@apply w-full rounded-lg border border-gold/40 bg-ink/60 px-4 py-3 text-ivory placeholder:text-ivory/40 focus:border-gold focus:outline-none}
+.divider{@apply mx-auto my-5 flex items-center justify-center gap-3 text-gold before:h-px before:w-16 before:bg-gold/60 after:h-px after:w-16 after:bg-gold/60;}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
